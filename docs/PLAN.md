@@ -55,6 +55,8 @@ Comprobado el 2027-01-01 contra la rama `sistema-recetas` de DashOS (41daa997): 
 el nombre da un fichero igual byte a byte que el de DashOS. Se compuso con programas de dos ramas distintas, así que vale para el formato. No
 se ha arrancado.
 
+Para A0 no se parte de ese commit, que falló su batería: se usa 02931617, de la misma rama, cuando pase la suya (dicho por dashos-paquetes).
+
 ## Fases
 
 | Fase | Qué | Acaba cuando | Espera a |
