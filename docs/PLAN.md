@@ -73,7 +73,7 @@ tools/captura.py capturas             # arranca en QEMU, sin ventana, y deja tre
 | **A3. Sus programas** | Hangar y los nuestros en el disco, y la caja Amiga lista para usar | En un disco recién hecho, se abre un módulo en Chipnotik y una página en Tachyon sin instalar nada | F4 de DashOS; cada programa |
 | **A4. Instalarla y ponerla al día** | Pendrive, clave propia, canales estable y pruebas | Se instala desde el pendrive y pasa sola de una versión a la siguiente | F1 y F2 de DashOS |
 | **A5. Usarla a diario** | El usuario la usa una semana en un PC de verdad en vez de Linux | La lista de lo que le ha hecho volver a Linux está vacía o decidida | El PC de verdad, de dashos-base |
-| **A6. Anunciarla** | Web, dominios y marca | Lo dice el usuario | Lo de abajo |
+| **A6. Anunciarla** | Web y anuncios | Lo dice el usuario | Lo de abajo |
 
 Para A1, dicho por dashos-temas: Zafiro se pone con `accent = sapphire` y `mode = light` en `Desktop/appearance`, y su fondo aparte, con
 `zafiro.png` en `Desktop/wallpaper`. La clave no cambiará. El Zafiro con relieve está en su rama y todavía no ha entrado en DashOS.
@@ -83,7 +83,6 @@ receta para ella. En cuanto salga, `recipes/aliadaos-pi.toml` con la misma carpe
 
 ## Antes de anunciarla
 
-- Registrar los dominios y la marca en la EUIPO (clase 9, y la 42 si hay servicios). Lo hace el usuario.
 - La palabra "Amiga" no va en la marca ni en el nombre de los temas: es de otros.
 - El repositorio ya es público. La web y los anuncios, cuando lo diga el usuario.
 

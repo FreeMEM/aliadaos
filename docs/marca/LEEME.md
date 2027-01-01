@@ -24,5 +24,3 @@ Las piezas llevan nombre de mujer, como los chips del Amiga (Agnus, Denise, Paul
 | Compositor | Blanca |
 | Audio | Nuka |
 | Permisos (la guardiana) | Nala |
-
-Por hacer: registrar los dominios y la marca en la EUIPO (clase 9, y la 42 si hay servicios).
