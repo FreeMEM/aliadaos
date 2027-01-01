@@ -93,4 +93,4 @@ receta para ella. En cuanto salga, `recipes/aliadaos-pi.toml` con la misma carpe
 1. **La marca se queda también en el repositorio de DashOS.** No se quita.
 2. **El dibujo del logo no cambia**: es el de `docs/marca`, aprobado el 2026-11-19.
 3. **El tema de serie es Zafiro.** Se hacen también los otros del Amiga, y el que más interesa es el de Magic WB. Los hace dashos-temas, en DashOS.
-4. **El color del logo es el violeta.** Sobre fondos oscuros o azules, las letras "OS" van en violeta muy claro (`docs/marca/logo-oscuro.svg`).
+4. **El color del logo es el coral**, `#EE6A4D`. Para fondos oscuros o azules, `docs/marca/logo-oscuro.svg`.

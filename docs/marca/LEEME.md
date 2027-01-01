@@ -9,9 +9,10 @@ GitHub siguen como DashOS. Dibujo propio, MPL-2.0 como el resto.
   vez es una A. Trazo blanco grueso con esquinas en punta sobre un color sólido.
 - `logo.svg`, `logo.png`: icono y nombre ("Aliada" en Rubik 500, "OS" en Rubik 300 del color del icono; Rubik es OFL),
   con el texto pasado a trazos para no depender de las fuentes instaladas. Para fondos claros.
-- `logo-oscuro.svg`, `logo-oscuro.png`: el mismo, para fondos oscuros o azules: "Aliada" en blanco y "OS" en violeta muy claro, `#D6CBFF`. Con el
-  violeta del icono, "OS" no se leía sobre el azul de Zafiro (lo pidió el usuario, 2027-01-01). El icono no cambia.
-- **El color es el violeta `#6B48DC`** (usuario, 2027-01-01). En `colores/` están también el coral y el rosa, que se descartaron.
+- `logo-oscuro.svg`, `logo-oscuro.png`: el mismo, para fondos oscuros o azules: "Aliada" en blanco y "OS" en el coral
+  del icono.
+- **El color es el coral `#EE6A4D`** (usuario, 2027-01-01): es el que más le gusta sobre fondo azul, el de Zafiro. En `colores/` están también el
+  violeta, que era el de antes (`#6B48DC`), y el rosa.
 - `descartes/`: el sol naciente de UsirOS.
 
 No se usa la palabra "Amiga" en la marca: es de otros.
