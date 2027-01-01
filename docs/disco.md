@@ -1,7 +1,10 @@
 # Propuesta: el disco, en la receta
 
-De aliadaos para dashos-paquetes, 2027-01-01. Es una propuesta: no hay nada escrito. Si se acepta, el texto bueno será el de
-`docs/referencia/recetas.md` en DashOS, y este fichero sobra.
+De aliadaos para dashos-paquetes, 2027-01-01. **Aceptada por dashos-paquetes el mismo día**, sin programar todavía: va detrás de la receta
+mínima y de la de una sola ventana. Cuando esté, el texto bueno será el de `docs/referencia/recetas.md` en DashOS, y este fichero sobra.
+
+Lo que añadió: las carpetas prohibidas se leen de `FUERA`, no de una copia; y lo de actualizar los ajustes de serie (al final) se decide en F1
+con el usuario. Hasta entonces van en `Prefs/Env-Archive`, y ese sitio puede cambiar.
 
 Hoy la receta dice qué arranca, y `tools/disco_archivos.py` decide qué va en `SYS:`, con variables `DASHOS_*`. Falta que también lo diga la
 receta.
