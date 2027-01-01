@@ -21,8 +21,8 @@ DashOS pone las piezas. AliadaOS elige y viste. Si algo hace falta en las dos, s
 | | DashOS | AliadaOS |
 |---|---|---|
 | Para quién | Quien quiere probar el sistema o hacer el suyo | Quien quiere usarlo y viene del Amiga |
-| Aspecto de serie | Claro, con los colores sacados del fondo | (P) Zafiro, el tema al estilo de AmigaOS 4, con su fondo |
-| Otros temas | Los que traiga | Los mismos, con los del Amiga los primeros |
+| Aspecto de serie | Claro, con los colores sacados del fondo | Zafiro, el tema al estilo de AmigaOS 4, con su fondo |
+| Otros temas | Los que traiga | Los mismos, con los del Amiga los primeros: el de Magic WB y el de MorphOS |
 | Programas | Los del sistema | Además Hangar, y los nuestros según estén: Chipnotik, Tachyon, Titán Kaizark |
 | Dock de serie | El de DashOS | (P) Archivos, Shell, Tachyon, Chipnotik, Hangar, Monitor y Ajustes, como en los bocetos |
 | Caja Amiga | La lleva | La lleva, y es lo primero que se cuida |
@@ -85,8 +85,13 @@ receta para ella. En cuanto salga, `recipes/aliadaos-pi.toml` con la misma carpe
 | Los ajustes de serie nuevos no llegan a quien ya la tiene instalada | Pasa hoy: las actualizaciones no tocan `Prefs`. Va en la propuesta del disco |
 | Parece una copia de AmigaOS | Dibujos y nombres propios, como en los temas |
 
+## Decidido por el usuario (2027-01-01)
+
+1. **La marca se queda también en el repositorio de DashOS.** No se quita.
+2. **El dibujo del logo no cambia**: es el de `docs/marca`, aprobado el 2026-11-19.
+3. **El tema de serie es Zafiro.** Se hacen también los otros del Amiga, y el que más interesa es el de Magic WB. Los hace dashos-temas, en DashOS.
+
 ## Por decidir por el usuario
 
-1. Si la marca se quita del repositorio de DashOS, que es público. (P) Sí, aunque el historial la seguirá enseñando.
-2. El color del logo: violeta, coral o rosa. (P) Coral: es el que más se ve sobre el azul de Zafiro.
-3. El tema de serie. (P) Zafiro.
+- El color del logo: violeta (el de ahora), coral o rosa. Con el violeta, sobre fondos azules las letras "OS" casi no se leen y habría que
+  aclararlas ahí.
