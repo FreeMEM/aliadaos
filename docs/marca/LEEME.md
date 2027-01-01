@@ -8,8 +8,10 @@ GitHub siguen como DashOS. Dibujo propio, MPL-2.0 como el resto.
 - `icono.svg`, `icono.png`: el icono, aprobado por el usuario el 2026-11-19: el check del Amiga dado la vuelta, que a la
   vez es una A. Trazo blanco grueso con esquinas en punta sobre un color sólido.
 - `logo.svg`, `logo.png`: icono y nombre ("Aliada" en Rubik 500, "OS" en Rubik 300 del color del icono; Rubik es OFL),
-  con el texto pasado a trazos para no depender de las fuentes instaladas.
-- `colores/`: el icono en violeta, coral y rosa. **Falta elegir color**; el boceto de la web usa el violeta `#6B48DC`.
+  con el texto pasado a trazos para no depender de las fuentes instaladas. Para fondos claros.
+- `logo-oscuro.svg`, `logo-oscuro.png`: el mismo, para fondos oscuros o azules: "Aliada" en blanco y "OS" en violeta muy claro, `#D6CBFF`. Con el
+  violeta del icono, "OS" no se leía sobre el azul de Zafiro (lo pidió el usuario, 2027-01-01). El icono no cambia.
+- **El color es el violeta `#6B48DC`** (usuario, 2027-01-01). En `colores/` están también el coral y el rosa, que se descartaron.
 - `descartes/`: el sol naciente de UsirOS.
 
 No se usa la palabra "Amiga" en la marca: es de otros.

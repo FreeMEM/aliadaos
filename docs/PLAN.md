@@ -61,7 +61,7 @@ se ha arrancado.
 |---|---|---|---|
 | **A0. La misma máquina, desde aquí** | La receta, `dashos.commit` y una orden que lo compone | El fichero sale igual que el de DashOS y arranca en QEMU hasta la pantalla de entrada | Que pase la batería de `sistema-recetas` |
 | **A1. Su disco** | `disk/` con el tema, el fondo, el dock y los ajustes | Arranca ya vestida, y la única diferencia con el disco de DashOS es nuestra carpeta | El disco en la receta ([disco.md](disco.md)) y los temas de dashos-temas |
-| **A2. Su nombre** | Nombre, versión e icono en la entrada, "Acerca de" y el instalador | No se lee "DashOS" en ninguna pantalla, salvo en "hecho con DashOS" | El dato del nombre, en DashOS; el color del logo |
+| **A2. Su nombre** | Nombre, versión e icono en la entrada, "Acerca de" y el instalador | No se lee "DashOS" en ninguna pantalla, salvo en "hecho con DashOS" | El dato del nombre, en DashOS |
 | **A3. Sus programas** | Hangar y los nuestros en el disco, y la caja Amiga lista para usar | En un disco recién hecho, se abre un módulo en Chipnotik y una página en Tachyon sin instalar nada | F4 de DashOS; cada programa |
 | **A4. Instalarla y ponerla al día** | Pendrive, clave propia, canales estable y pruebas | Se instala desde el pendrive y pasa sola de una versión a la siguiente | F1 y F2 de DashOS |
 | **A5. Usarla a diario** | El usuario la usa una semana en un PC de verdad en vez de Linux | La lista de lo que le ha hecho volver a Linux está vacía o decidida | El PC de verdad, de dashos-base |
@@ -93,8 +93,4 @@ receta para ella. En cuanto salga, `recipes/aliadaos-pi.toml` con la misma carpe
 1. **La marca se queda también en el repositorio de DashOS.** No se quita.
 2. **El dibujo del logo no cambia**: es el de `docs/marca`, aprobado el 2026-11-19.
 3. **El tema de serie es Zafiro.** Se hacen también los otros del Amiga, y el que más interesa es el de Magic WB. Los hace dashos-temas, en DashOS.
-
-## Por decidir por el usuario
-
-- El color del logo: violeta (el de ahora), coral o rosa. Con el violeta, sobre fondos azules las letras "OS" casi no se leen y habría que
-  aclararlas ahí.
+4. **El color del logo es el violeta.** Sobre fondos oscuros o azules, las letras "OS" van en violeta muy claro (`docs/marca/logo-oscuro.svg`).
