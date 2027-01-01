@@ -1,9 +1,7 @@
 # Marca
 
-**AliadaOS** es el nombre público previsto de DashOS (usuario, 2026-11-19; sustituye a UsirOS, del 2026-11-14).
-**Todavía no sale al público** (usuario, 2026-12-05): ni este nombre, ni su logo, ni "cápsulas" para las cajas se usan
-en la web, en los README ni en anuncios hasta que el usuario lo diga. Mientras tanto, el código, el repositorio y
-GitHub siguen como DashOS. Dibujo propio, MPL-2.0 como el resto.
+**AliadaOS** es el nombre de la distribución. El repositorio es público desde el 2027-01-01, por decisión del usuario. Dibujo propio, MPL-2.0
+como el resto.
 
 - `icono.svg`, `icono.png`: el icono, aprobado por el usuario el 2026-11-19: el check del Amiga dado la vuelta, que a la
   vez es una A. Trazo blanco grueso con esquinas en punta sobre un color sólido.
@@ -27,5 +25,4 @@ Las piezas llevan nombre de mujer, como los chips del Amiga (Agnus, Denise, Paul
 | Audio | Nuka |
 | Permisos (la guardiana) | Nala |
 
-Antes de anunciarlo: registrar aliadaos.com, aliadaos.org y aliada-os.com, y la marca en la EUIPO (clase 9, y la 42 si
-hay servicios). El Corte Inglés tiene marcas "ALIADA", pero ninguna en las clases 9 ni 42 (OMPI, 2026-11-19).
+Por hacer: registrar los dominios y la marca en la EUIPO (clase 9, y la 42 si hay servicios).

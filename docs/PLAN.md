@@ -83,9 +83,9 @@ receta para ella. En cuanto salga, `recipes/aliadaos-pi.toml` con la misma carpe
 
 ## Antes de anunciarla
 
-- Registrar aliadaos.com, aliadaos.org y aliada-os.com, y la marca en la EUIPO (clase 9, y la 42 si hay servicios). Lo hace el usuario.
+- Registrar los dominios y la marca en la EUIPO (clase 9, y la 42 si hay servicios). Lo hace el usuario.
 - La palabra "Amiga" no va en la marca ni en el nombre de los temas: es de otros.
-- Hasta que el usuario lo diga, ni el nombre, ni el logo, ni "cápsulas" salen al público.
+- El repositorio ya es público. La web y los anuncios, cuando lo diga el usuario.
 
 ## Lo que puede salir mal
 
@@ -102,3 +102,5 @@ receta para ella. En cuanto salga, `recipes/aliadaos-pi.toml` con la misma carpe
 2. **El dibujo del logo no cambia**: es el de `docs/marca`, aprobado el 2026-11-19.
 3. **El tema de serie es Zafiro.** Se hacen también los otros del Amiga, y el que más interesa es el de Magic WB. Los hace dashos-temas, en DashOS.
 4. **El color del logo es el coral**, `#EE6A4D`. Para fondos oscuros o azules, `docs/marca/logo-oscuro.svg`.
+5. **El repositorio es público** desde el 2027-01-01.
+6. **El idioma de serie es el inglés**, como en DashOS. Cada persona elige el suyo.
