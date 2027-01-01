@@ -1,0 +1,15 @@
+# AliadaOS para un PC (x86-64). Parte de la receta de PC de DashOS y dice solo lo que cambia. El formato, en
+# docs/referencia/recetas.md de DashOS; sobre qué DashOS está hecha, en dashos.commit.
+
+format = 1
+extends = "pc.toml"
+name = "AliadaOS"
+
+[system]
+name = "AliadaOS"
+version = "0.1"
+
+# Lo que se pone encima del disco de DashOS: el tema Zafiro con su fondo, y el dock.
+[[files]]
+name = "aliadaos"
+folder = "disk/aliadaos"

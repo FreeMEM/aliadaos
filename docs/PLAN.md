@@ -51,19 +51,25 @@ docs/                      este plan, la propuesta del disco y la marca
 
 Aquí no hay código del sistema. Si hace falta cambiar una pieza, se pide a DashOS.
 
-Comprobado el 2027-01-01 contra la rama `sistema-recetas` de DashOS (41daa997): una receta de tres líneas que parte de `pc.toml` y solo cambia
-el nombre da un fichero igual byte a byte que el de DashOS. Se compuso con programas de dos ramas distintas, así que vale para el formato. No
-se ha arrancado.
+Para hacerla y verla:
 
-Para A0 no se parte de ese commit, que falló su batería: se usa 02931617, de la misma rama, cuando pase la suya (dicho por dashos-paquetes).
+```bash
+export DASHOS=ruta/de/dashos          # en el commit de dashos.commit
+make -C $DASHOS/kernel x86-uso-imagen target/nvme-x86.img SIN_LINUX=1
+tools/componer.sh                     # build/aliadaos-pc.sys y build/aliadaos-pc.img
+tools/captura.py capturas             # arranca en QEMU, sin ventana, y deja tres capturas
+```
+
+**Estado (2027-01-01)**: arranca en QEMU hasta el escritorio, con su nombre, su versión, Zafiro, su fondo y su dock. Es sobre la rama
+`sistema-recetas` de DashOS, que no ha pasado su batería ni está en main. Con la caja Linux no se ha probado.
 
 ## Fases
 
 | Fase | Qué | Acaba cuando | Espera a |
 |---|---|---|---|
-| **A0. La misma máquina, desde aquí** | La receta, `dashos.commit` y una orden que lo compone | El fichero sale igual que el de DashOS y arranca en QEMU hasta la pantalla de entrada | Que pase la batería de `sistema-recetas` |
-| **A1. Su disco** | `disk/` con el tema, el fondo, el dock y los ajustes | Arranca ya vestida, y la única diferencia con el disco de DashOS es nuestra carpeta | El disco en la receta ([disco.md](disco.md)) y los temas de dashos-temas |
-| **A2. Su nombre** | Nombre, versión e icono en la entrada, "Acerca de" y el instalador | No se lee "DashOS" en ninguna pantalla, salvo en "hecho con DashOS" | El dato del nombre, en DashOS |
+| **A0. La misma máquina, desde aquí** (hecha en QEMU) | La receta, `dashos.commit` y una orden que lo compone | El fichero sale igual que el de DashOS y arranca en QEMU hasta la pantalla de entrada | Que `sistema-recetas` pase su batería y entre en main de DashOS |
+| **A1. Su disco** (empezada: tema, fondo y dock) | `disk/` con el tema, el fondo, el dock y los ajustes | Arranca ya vestida, y la única diferencia con el disco de DashOS es nuestra carpeta | Los temas de dashos-temas, y los iconos del dock: hoy salen letras |
+| **A2. Su nombre** (empezada: nombre y versión) | Nombre, versión e icono en la entrada, "Acerca de" y el instalador | No se lee "DashOS" en ninguna pantalla, salvo en "hecho con DashOS" | El icono propio, que DashOS todavía no sabe enseñar |
 | **A3. Sus programas** | Hangar y los nuestros en el disco, y la caja Amiga lista para usar | En un disco recién hecho, se abre un módulo en Chipnotik y una página en Tachyon sin instalar nada | F4 de DashOS; cada programa |
 | **A4. Instalarla y ponerla al día** | Pendrive, clave propia, canales estable y pruebas | Se instala desde el pendrive y pasa sola de una versión a la siguiente | F1 y F2 de DashOS |
 | **A5. Usarla a diario** | El usuario la usa una semana en un PC de verdad en vez de Linux | La lista de lo que le ha hecho volver a Linux está vacía o decidida | El PC de verdad, de dashos-base |
